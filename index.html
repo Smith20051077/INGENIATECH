@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="estyle.css">
+<title>INGENIATECH | Aprende Programación</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<nav>
+  <div class="logo">INGENIATECH</div>
+
+  <div class="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="#cursos">Cursos</a>
+  </div>
+
+  <button class="theme-btn" onclick="toggleTheme()">🌙 / ☀️</button>
+</nav>
+
+
+<section id="inicio" class="hero">
+  <h1>Aprende Programación GRATIS</h1>
+  <p>La plataforma educativa para ingenieros de sistemas</p>
+</section>
+
+<section id="cursos">
+<h2>🎓 Cursos de Programación</h2>
+
+<div class="videos">
+
+<div class="card">
+<iframe src="https://www.youtube.com/embed/kqtD5dpn9C8" title="Python desde Cero"></iframe>
+<h3>Python desde Cero</h3>
+</div>
+
+<div class="card">
+<iframe src="https://www.youtube.com/embed/UB1O30fR-EE" title="HTML y CSS Completo"></iframe>
+<h3>HTML y CSS Completo</h3>
+</div>
+
+<div class="card">
+<iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" title="JavaScript para Principiantes"></iframe>
+<h3>JavaScript para Principiantes</h3>
+</div>
+
+<div class="card">
+<iframe src="https://www.youtube.com/embed/Ke90Tje7VS0" title="React JS Curso Completo"></iframe>
+<h3>React JS Curso Completo</h3>
+</div>
+
+<div class="card">
+<iframe src="https://www.youtube.com/embed/3JluqTojuME" title="Node.js Backend"></iframe>
+<h3>Node.js Backend</h3>
+</div>
+
+<div class="card">
+<iframe src="https://www.youtube.com/embed/HXV3zeQKqGY" title="Git y GitHub Profesional"></iframe>
+<h3>SQL EN 4 HORAS</h3>
+</div>
+
+</div>
+</section>
+
+
+<footer>
+© 2026 INGENIATECH — Plataforma gratuita para ingenieros del futuro 🚀
+</footer>
+
+<script>
+function toggleTheme(){
+  document.body.classList.toggle("dark");
+
+  localStorage.setItem(
+    "theme",
+    document.body.classList.contains("dark") ? "dark" : "light"
+  );
+}
+
+window.onload=()=>{
+  if(localStorage.getItem("theme")==="dark"){
+    document.body.classList.add("dark");
+  }
+}
+</script>
+</body>
+</html>
